@@ -4,6 +4,8 @@ Matias Linardelli
 Thiago Lopez
 Ignacio Lara
 
+Link video: https://youtu.be/8bS33Sv4Joo
+
 DESCRIPCION:
 Este sistema permite gestionar una base de datos de países almacenada en un archivo de formato CSV (paises.csv). Está diseñado con un enfoque modular y robusto, incorporando validaciones exhaustivas para evitar errores de ejecución ante entradas incorrectas del usuario o anomalías en el archivo de datos.
 
